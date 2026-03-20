@@ -94,7 +94,7 @@ ASCII architecture view:
      |  User  | -----> | Enrollment | -----> | Course  | -----> | Module |
      +--------+        +------------+        +----+----+        +----+---+
                                                      |                |
-                                                     | contains        | contains
+                                                     | contains       | contains
                                                      v                v
                                                +-----------------------------+
                                                |           Lesson            |
